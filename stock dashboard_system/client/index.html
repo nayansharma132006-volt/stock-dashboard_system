@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Stock Prediction Dashboard</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<h1>Stock Market Prediction Dashboard</h1>
+
+<input type="text" id="symbol" placeholder="Enter Stock Symbol">
+<button onclick="fetchStock()">Search</button>
+
+<h3 id="prediction"></h3>
+
+<canvas id="stockChart"></canvas>
+
+<script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+<script src="app.js"></script>
+
+</body>
+</html>
